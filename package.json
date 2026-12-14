@@ -1,0 +1,16 @@
+{
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "lucide": "^1.91.0",
+    "mp4-muxer": "^5.2.2",
+    "three": "^0.180.0",
+    "webm-muxer": "^5.1.4"
+  },
+  "name": "forma-3d",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node check.mjs"
+  }
+}
